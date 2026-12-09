@@ -59,7 +59,3 @@ def bandit_scan(project_path):
     except Exception as e:
         return {"status": "error", "message": str(e)}
 
-
-result = bandit_scan(r"C:\Users\nouhm\OneDrive\Desktop\application securité\scanners\bandit_test.py")
-
-print(json.dumps(result, indent=4, ensure_ascii=False))
